@@ -1,0 +1,8 @@
+{
+  "name": "deepseek-r1-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Local agentic runner for DeepSeek-R1-32B in Ollama",
+  "main": "agent.js",
+  "dependencies": {}
+}
